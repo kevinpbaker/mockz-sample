@@ -1,0 +1,24 @@
+{
+  "id": "ncharbor-new-on-desktop",
+  "by": "Lena Park",
+  "at": 1793509290508,
+  "text": "@Sam Okoro On a desktop, should New open a full page, or a panel beside the list like a conversation does?\n\nSam Okoro: A full page for now. It keeps Start a conversation the same at every size. We can try a panel as a direction.",
+  "file": "mocks/Inbox/Inbox.tsx",
+  "screen": "Inbox",
+  "anchor": {
+    "owners": [
+      "mocks/Inbox/Inbox.tsx:47:5",
+      "mocks/Inbox/Inbox.tsx:52:17",
+      "components/InboxList.tsx:36:9",
+      "components/InboxList.tsx:36:63"
+    ],
+    "source": "components/Button.tsx:53:9",
+    "index": 0,
+    "label": "Button “New”",
+    "loose": "AppShell“” > InboxList“” > PageHeader“” > Button“New” > components/Button.tsx:53:9",
+    "at": {
+      "x": 0.836,
+      "y": 0.5
+    }
+  }
+}
