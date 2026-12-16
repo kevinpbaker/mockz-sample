@@ -19,6 +19,8 @@ const tooShort = (password: unknown) => String(password ?? '').length < SHORTEST
 export const flows = [
   {
     name: 'Sign in',
+    // Every field starts empty in Play, whichever state asks for it first.
+    values: { email: '', password: '' },
     steps: [
       {
         screen: SignIn,
@@ -39,6 +41,7 @@ export const flows = [
   },
   {
     name: 'Create an account',
+    values: { name: '', email: '', password: '' },
     steps: [
       {
         screen: SignUp,
@@ -57,6 +60,7 @@ export const flows = [
   },
   {
     name: 'Reset a password',
+    values: { email: '', password: '', newPassword: '' },
     steps: [
       { screen: SignIn, label: 'Forgot password?' },
       {

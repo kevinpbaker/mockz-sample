@@ -2,7 +2,7 @@
 
 A sample design for [Mockz](https://design.mockz.app): **Harbor**, a shared
 inbox for the support team of Juniper Ceramics, a small pottery shop. It
-has four screens with eight states, three flows, a direction and nineteen
+has ten screens with thirteen states, six flows, a direction and twenty-one
 components, in light and dark, at phone, tablet and desktop size. The
 team's notes, comments and statuses come with it. Everything is written
 as Gesso TSX, which is code your developers can read.
@@ -31,7 +31,9 @@ as Gesso TSX, which is code your developers can read.
    too. Then play Start a conversation and type a name with no `@` in
    To: Send takes you back with an error. Correct it, and Send goes on.
    Last, play Resolve a conversation: the inbox you come back to shows
-   it resolved, and the counts in the sidebar go down.
+   it resolved, and the counts in the sidebar go down. Under
+   Authentication, play Sign in: type a password with `wrong` in it to
+   see the error.
 2. **Open the menus.** In Play, press Sam Okoro to assign the
    conversation, or Mark resolved to see the dialog. On the board, the
    `assigning` and `resolving` states show them open.
@@ -55,6 +57,7 @@ as Gesso TSX, which is code your developers can read.
 | `theme.ts` | The design system: colors (light and dark), the type scale in Inter, radii, shadows, control sizes for a mouse and a finger, and the timing of motion. |
 | `fonts/` | Inter, in four weights. |
 | `components/` | The parts the screens are made of. Each `.examples.tsx` file gives a component's states for the Components page. |
+| `mocks/Authentication/` | Sign in, create an account and reset a password: six screens with their errors, and the three flows that connect them and end in the inbox. |
 | `mocks/Inbox/` | The inbox (empty, and on tour), a conversation (assigning, resolving, after a reply), a new conversation (with an error, and sent), and the three flows that connect them (`flows.ts`). |
 | `mocks/Settings.tsx` | Your profile, notifications and assignment settings. |
 | `variations/Inbox/` | A direction for the inbox, `compact`. |
@@ -68,6 +71,7 @@ as Gesso TSX, which is code your developers can read.
 | --- | --- |
 | `AppShell` | The sidebar from a tablet up, and the tab bar on a phone. |
 | `AssignMenu` | Who a conversation is assigned to, and a popover to change it. |
+| `AuthLayout` | Harbor before a person is signed in: the form, full on a phone and a card from a tablet up. |
 | `Avatar` | A person's initials in a circle. |
 | `Button` | Primary, secondary and quiet buttons, with an icon or without. |
 | `Card` | A group of related rows, with a title. |
@@ -83,7 +87,8 @@ as Gesso TSX, which is code your developers can read.
 | `SearchField` | A field to find a conversation. |
 | `SettingsRow` | One setting and its control. |
 | `StatusPill` | New, open, waiting or resolved. |
-| `TextField` | A labeled field, with an error. |
+| `TextField` | A labeled field, with a hint or an error. `secret` hides a password, with an eye to show it. |
+| `TextLink` | Words that go to another screen. |
 | `Toggle` | An on and off switch. |
 
 ## How it is written
