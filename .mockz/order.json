@@ -1,0 +1,12 @@
+{
+  "order": {
+    "Authentication": [
+      "SignIn",
+      "SignUp",
+      "VerifyEmail",
+      "ForgotPassword",
+      "CheckEmail",
+      "NewPassword"
+    ]
+  }
+}
