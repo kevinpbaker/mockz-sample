@@ -1,5 +1,6 @@
 import { Inbox } from '../Inbox/Inbox';
 import { Inbox as FirstInbox } from '../Inbox/Inbox.tour';
+import { Settings } from '../Settings';
 import { CheckEmail } from './CheckEmail';
 import { SHORTEST_PASSWORD } from './checks';
 import { ForgotPassword } from './ForgotPassword';
@@ -77,6 +78,15 @@ export const flows = [
         links: [{ label: 'Back to sign in', to: SignIn }]
       },
       { screen: Inbox }
+    ]
+  },
+  {
+    name: 'Sign out',
+    values: { email: '', password: '' },
+    steps: [
+      { screen: Inbox, label: 'Settings' },
+      { screen: Settings, label: 'Sign out' },
+      { screen: SignIn }
     ]
   }
 ];

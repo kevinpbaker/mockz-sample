@@ -2,7 +2,7 @@
 
 A sample design for [Mockz](https://design.mockz.app): **Harbor**, a shared
 inbox for the support team of Juniper Ceramics, a small pottery shop. It
-has ten screens with thirteen states, six flows, a direction and twenty-one
+has ten screens with thirteen states, seven flows, a direction and twenty-one
 components, in light and dark, at phone, tablet and desktop size. The
 team's notes, comments and statuses come with it. Everything is written
 as Gesso TSX, which is code your developers can read.
@@ -57,9 +57,9 @@ as Gesso TSX, which is code your developers can read.
 | `theme.ts` | The design system: colors (light and dark), the type scale in Inter, radii, shadows, control sizes for a mouse and a finger, and the timing of motion. |
 | `fonts/` | Inter, in four weights. |
 | `components/` | The parts the screens are made of. Each `.examples.tsx` file gives a component's states for the Components page. |
-| `mocks/Authentication/` | Sign in, create an account and reset a password: six screens with their errors, and the three flows that connect them and end in the inbox. |
+| `mocks/Authentication/` | Sign in, create an account and reset a password: six screens with their errors, the three flows that connect them and end in the inbox, and a fourth that signs out. |
 | `mocks/Inbox/` | The inbox (empty, and on tour), a conversation (assigning, resolving, after a reply), a new conversation (with an error, and sent), and the three flows that connect them (`flows.ts`). |
-| `mocks/Settings.tsx` | Your profile, notifications and assignment settings. |
+| `mocks/Settings.tsx` | Your profile, notifications and assignment settings, and Sign out. |
 | `variations/Inbox/` | A direction for the inbox, `compact`. |
 | `.mockz/` | The team's statuses, notes and comments. Mockz keeps them in the repository, so they travel with the design. |
 | `code-links.json` | Where four of the components are built in the team's code, for Develop mode. |

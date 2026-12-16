@@ -9,7 +9,7 @@ import { PageHeader } from '../components/PageHeader';
 import { SettingsRow } from '../components/SettingsRow';
 import { Toggle } from '../components/Toggle';
 
-/** Your settings: your profile, when Harbor tells you something, and how work is shared. */
+/** Your settings: your profile, when Harbor tells you something, how work is shared, and the way out. */
 export function Settings() {
   return (
     <AppShell current="settings">
@@ -51,6 +51,11 @@ export function Settings() {
                 <Toggle on={false} disabled={true} label="Weekend replies" />
               </SettingsRow>
             </column>
+          </Card>
+          <Card>
+            <SettingsRow label="Sign out of Harbor" description="Only on this device. Your other devices stay signed in.">
+              <Button label="Sign out" variant="secondary" size="small" />
+            </SettingsRow>
           </Card>
         </column>
       </ScrollArea>
