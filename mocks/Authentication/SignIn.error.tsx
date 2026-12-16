@@ -18,10 +18,12 @@ export function SignIn(_inputs: unknown, ctx: ComponentContext) {
       link="Create an account">
       <column gap={16}>
         <TextField label="Work email" placeholder="name@example.com" error={emailError(email)} {...bind(email)} />
-        <TextField label="Password" secret={true} error={emptyError(password, 'Enter your password.')} {...bind(password)} />
-        <row x="end">
-          <TextLink label="Forgot password?" />
-        </row>
+        <column gap={4}>
+          <TextField label="Password" secret={true} error={emptyError(password, 'Enter your password.')} {...bind(password)} />
+          <row x="end">
+            <TextLink label="Forgot password?" />
+          </row>
+        </column>
         <Button label="Sign in" />
       </column>
     </AuthLayout>

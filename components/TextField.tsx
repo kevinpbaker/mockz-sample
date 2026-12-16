@@ -56,7 +56,7 @@ export function TextField(
           minHeight={combineLatest([sizes, inputs.multiline]).pipe(map(([tokens, multiline]) => (multiline === true ? 120 : tokens.medium.height)))}
           verticalAlign={inputs.multiline.pipe(map(multiline => (multiline === true ? 'top' : 'middle')))}
           paddingLeft={12}
-          // Room for the eye, so a long password does not run under it.
+          // mockz-accept off-scale: as wide as the eye's button, so a long password does not run under it
           paddingRight={combineLatest([sizes, secret]).pipe(map(([tokens, isSecret]) => (isSecret ? tokens.medium.height : 12)))}
           paddingY={8}
           borderRadius="medium"

@@ -46,7 +46,8 @@ export function AuthLayout(inputs: Inputs<{ title: string; subtitle: string; que
     size.width >= 600 ? (
       <column width={percent(100)} height={percent(100)} backgroundColor="surface">
         <ScrollArea width={percent(100)} flex={1} minHeight={0} padding={32}>
-          <column width={percent(100)} minHeight={percent(100)} x="center" y="center">
+          {/* As tall as the screen inside the padding, so the card is in the middle, and scrolls when it is taller. */}
+          <column width={percent(100)} minHeight={size.height - 64} x="center" y="center">
             <column width={400} padding={32} borderRadius="large" borderWidth={1} borderColor="border" backgroundColor="background" boxShadows="small">
               {content()}
             </column>
