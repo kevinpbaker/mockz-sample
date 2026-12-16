@@ -50,7 +50,7 @@ export const flows = [
         branches: [
           { name: 'no name', when: { value: 'name', is: 'empty' }, to: SignUpWrong },
           { name: 'not an email', when: { value: 'email', is: 'not an email' }, to: SignUpWrong },
-          { name: 'password too short', when: (values: Record<string, unknown>) => tooShort(values.password), to: SignUpWrong }
+          { name: 'the password is too short', when: (values: Record<string, unknown>) => tooShort(values.password), to: SignUpWrong }
         ],
         links: [{ label: 'Sign in', to: SignIn }]
       },
@@ -74,7 +74,7 @@ export const flows = [
       {
         screen: NewPassword,
         label: 'Save and sign in',
-        branches: [{ name: 'password too short', when: (values: Record<string, unknown>) => tooShort(values.newPassword), to: TooShort }],
+        branches: [{ name: 'the password is too short', when: (values: Record<string, unknown>) => tooShort(values.newPassword), to: TooShort }],
         links: [{ label: 'Back to sign in', to: SignIn }]
       },
       { screen: Inbox }
