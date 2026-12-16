@@ -6,3 +6,6 @@ workbench/
 .mockz/presence/
 .mcp.json
 .claude/settings.local.json
+
+# Mockz: one person's working state
+ideas/
